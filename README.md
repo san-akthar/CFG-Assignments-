@@ -6,3 +6,7 @@ My name is Sania and this is my first time using GitHub. I have limited experien
 ***This is a test for bold and italic font***
 *This is an italics test*
 I am trialling <sub>subscript</sub> text
+
+Git Ignore exists to ensure that certain files not tracked by Git remain untracked
+
+
