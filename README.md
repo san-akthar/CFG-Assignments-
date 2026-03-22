@@ -6,3 +6,5 @@ My name is Sania and this is my first time using GitHub. I have limited experien
 ***This is a test for bold and italic font***
 *This is an italics test*
 I am trialling <sub>subscript</sub> text
+
+I have opened and am saving this on VS Code
