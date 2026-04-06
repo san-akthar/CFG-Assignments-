@@ -1,5 +1,6 @@
 # Anime Finder CFG Assignment 2 Sania Akthar
 # API: Jikan (https://jikan.moe/)
+# I used the above API to create an anime finder, you can get information on anime by entering the name or enter 'random' to get a reccomendation 
 # No API key needed
 
 # External module:
